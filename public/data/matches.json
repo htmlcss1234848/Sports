@@ -753,222 +753,6 @@
     "reminder_before": 5
   },
   {
-    "id": "a3eb4e36bb3c961cfe2d",
-    "title": "Sale Sharks Vs Exeter Chiefs",
-    "team_1": "Sale Sharks",
-    "team_2": "Exeter Chiefs",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4195/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/43335/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
-    "src": "",
-    "event_name": "Rugby",
-    "venue": "",
-    "startTime": "2026-12-06T15:00:00Z",
-    "endTime": "2026-12-06T18:00:00Z",
-    "servers": [
-      {
-        "server_name": "TNT1UK SPORTS FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "f59e63a133ae4748c1f8",
-    "title": "Charlotte FC Vs FC Cincinnati",
-    "team_1": "Charlotte FC",
-    "team_2": "FC Cincinnati",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/404108/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/215167/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-06T17:00:00Z",
-    "endTime": "2026-12-06T20:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "6e75a205441ec8ac9c94",
-    "title": "Atlanta Falcons Vs Detroit Lions",
-    "team_1": "Atlanta Falcons",
-    "team_2": "Detroit Lions",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4393/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4419/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "8f2059ba4f240bb2c18b",
-    "title": "New Orleans Saints Vs Green Bay Packers",
-    "team_1": "New Orleans Saints",
-    "team_2": "Green Bay Packers",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4425/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4420/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "0af90ea4b7e73665700f",
-    "title": "Cleveland Browns Vs Cincinnati Bengals",
-    "team_1": "Cleveland Browns",
-    "team_2": "Cincinnati Bengals",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4417/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4416/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "3727c1cf7b78e5da212f",
-    "title": "Chicago Bears Vs Jacksonville Jaguars",
-    "team_1": "Chicago Bears",
-    "team_2": "Jacksonville Jaguars",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4391/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4386/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "00f52d343a1c2af211cd",
-    "title": "New York Giants Vs San Francisco 49ers",
-    "team_1": "New York Giants",
-    "team_2": "San Francisco 49ers",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4426/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4389/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "a497e3668aa274a08e04",
-    "title": "Tampa Bay Buccaneers Vs Los Angeles Chargers",
-    "team_1": "Tampa Bay Buccaneers",
-    "team_2": "Los Angeles Chargers",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4388/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4429/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "0cbf2b3eda46d9a1a21d",
-    "title": "Tennessee Titans Vs Washington Commanders",
-    "team_1": "Tennessee Titans",
-    "team_2": "Washington Commanders",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4431/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4432/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T18:00:00Z",
-    "endTime": "2026-12-06T21:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
     "id": "654224aa5c0bbcf4585a",
     "title": "FC Dallas Vs St.Louis City",
     "team_1": "FC Dallas",
@@ -5292,6 +5076,222 @@
         "stream_type": "mpd",
         "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
         "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a3eb4e36bb3c961cfe2d",
+    "title": "Sale Sharks Vs Exeter Chiefs",
+    "team_1": "Sale Sharks",
+    "team_2": "Exeter Chiefs",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4195/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/43335/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/424/image/dark",
+    "src": "",
+    "event_name": "Rugby",
+    "venue": "",
+    "startTime": "2026-12-06T15:00:00Z",
+    "endTime": "2026-12-06T18:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT1UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "f59e63a133ae4748c1f8",
+    "title": "Charlotte FC Vs FC Cincinnati",
+    "team_1": "Charlotte FC",
+    "team_2": "FC Cincinnati",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/404108/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/215167/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-06T17:00:00Z",
+    "endTime": "2026-12-06T20:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "6e75a205441ec8ac9c94",
+    "title": "Atlanta Falcons Vs Detroit Lions",
+    "team_1": "Atlanta Falcons",
+    "team_2": "Detroit Lions",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4393/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4419/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "8f2059ba4f240bb2c18b",
+    "title": "New Orleans Saints Vs Green Bay Packers",
+    "team_1": "New Orleans Saints",
+    "team_2": "Green Bay Packers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4425/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4420/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0af90ea4b7e73665700f",
+    "title": "Cleveland Browns Vs Cincinnati Bengals",
+    "team_1": "Cleveland Browns",
+    "team_2": "Cincinnati Bengals",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4417/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4416/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "3727c1cf7b78e5da212f",
+    "title": "Chicago Bears Vs Jacksonville Jaguars",
+    "team_1": "Chicago Bears",
+    "team_2": "Jacksonville Jaguars",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4391/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4386/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "00f52d343a1c2af211cd",
+    "title": "New York Giants Vs San Francisco 49ers",
+    "team_1": "New York Giants",
+    "team_2": "San Francisco 49ers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4426/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4389/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a497e3668aa274a08e04",
+    "title": "Tampa Bay Buccaneers Vs Los Angeles Chargers",
+    "team_1": "Tampa Bay Buccaneers",
+    "team_2": "Los Angeles Chargers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4388/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4429/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0cbf2b3eda46d9a1a21d",
+    "title": "Tennessee Titans Vs Washington Commanders",
+    "team_1": "Tennessee Titans",
+    "team_2": "Washington Commanders",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4431/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4432/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T18:00:00Z",
+    "endTime": "2026-12-06T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
         "regionTag": ""
       }
     ],
