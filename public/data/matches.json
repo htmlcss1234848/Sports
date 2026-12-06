@@ -502,30 +502,6 @@
     "reminder_before": 5
   },
   {
-    "id": "1fd05ee97632fb12606d",
-    "title": "AEW Collision Vs AEW COLLISION",
-    "team_1": "AEW Collision",
-    "team_2": "AEW COLLISION",
-    "team_1_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-    "team_2_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-    "event_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
-    "src": "",
-    "event_name": "Boxing",
-    "venue": "",
-    "startTime": "2026-12-06T00:00:00Z",
-    "endTime": "2026-12-06T03:00:00Z",
-    "servers": [
-      {
-        "server_name": "HD QUALITY.",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
     "id": "c1ac7ffcc985e6487b75",
     "title": "Carolina Hurricanes Vs Toronto Maple Leafs",
     "team_1": "Carolina Hurricanes",
@@ -660,54 +636,6 @@
     "reminder_before": 5
   },
   {
-    "id": "265d0cac98cf40d60473",
-    "title": "Indiana Hoosiers Vs UCLA Bruins",
-    "team_1": "Indiana Hoosiers",
-    "team_2": "UCLA Bruins",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4375/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4313/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T01:00:00Z",
-    "endTime": "2026-12-06T04:00:00Z",
-    "servers": [
-      {
-        "server_name": "FOX DEPORTES FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "68b8c781e0b80eda5946",
-    "title": "UTSA Roadrunners Vs North Texas Mean Green",
-    "team_1": "UTSA Roadrunners",
-    "team_2": "North Texas Mean Green",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/188116/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4302/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T01:00:00Z",
-    "endTime": "2026-12-06T04:00:00Z",
-    "servers": [
-      {
-        "server_name": "TSN3 SPORTS FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
-        "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
     "id": "976b9507ed34189cc1ed",
     "title": "Minnesota Wild Vs Philadelphia Flyers",
     "team_1": "Minnesota Wild",
@@ -726,61 +654,6 @@
         "stream_type": "m3u8",
         "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "9734ef5ea33b71b7dfd6",
-    "title": "Wellington Phoenix Vs Adelaide United",
-    "team_1": "Wellington Phoenix",
-    "team_2": "Adelaide United",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/7568/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2946/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-06T02:00:00Z",
-    "endTime": "2026-12-06T05:00:00Z",
-    "servers": [
-      {
-        "server_name": "TNT2UK SPORTS FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "0a89b12883f467d3841a",
-    "title": "Cruz Azul Vs CD Toluca",
-    "team_1": "Cruz Azul",
-    "team_2": "CD Toluca",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/1947/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/1931/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-06T03:00:00Z",
-    "endTime": "2026-12-06T06:00:00Z",
-    "servers": [
-      {
-        "server_name": "TUDN MEXICO FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
-        "drm_key": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
-        "regionTag": ""
-      },
-      {
-        "server_name": "CANAL5 MX+ FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
-        "drm_key": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
         "regionTag": ""
       }
     ],
@@ -849,30 +722,6 @@
     "reminder_before": 5
   },
   {
-    "id": "19d7cf150e6f7c5fbe57",
-    "title": "Portland Trail Blazers Vs Memphis Grizzlies",
-    "team_1": "Portland Trail Blazers",
-    "team_2": "Memphis Grizzlies",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/3414/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/3415/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
-    "src": "",
-    "event_name": "Basketball",
-    "venue": "",
-    "startTime": "2026-12-06T03:00:00Z",
-    "endTime": "2026-12-06T06:00:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
     "id": "82497312f40880ab0937",
     "title": "SPORTS LIVE Vs SPORTS LIVE",
     "team_1": "SPORTS LIVE",
@@ -898,54 +747,6 @@
         "stream_type": "m3u8",
         "stream_url": "https://chatgpt.hereisman.net/playlist/54923/load-playlist-multi?&.m3u8",
         "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "0fc5c9dda54767922656",
-    "title": "UCLA Bruins Vs Gonzaga Bulldogs",
-    "team_1": "UCLA Bruins",
-    "team_2": "Gonzaga Bulldogs",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/34626/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/34620/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
-    "src": "",
-    "event_name": "Basketball",
-    "venue": "",
-    "startTime": "2026-12-06T04:30:00Z",
-    "endTime": "2026-12-06T07:30:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "228ce77242a788bd0f28",
-    "title": "Sydney FC Vs Melbourne Victory",
-    "team_1": "Sydney FC",
-    "team_2": "Melbourne Victory",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/5971/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/5970/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-06T06:00:00Z",
-    "endTime": "2026-12-06T09:00:00Z",
-    "servers": [
-      {
-        "server_name": "TNT1UK SPORTS FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "regionTag": ""
       }
     ],
@@ -5202,6 +5003,30 @@
     "reminder_before": 5
   },
   {
+    "id": "1fd05ee97632fb12606d",
+    "title": "AEW Collision Vs AEW COLLISION",
+    "team_1": "AEW Collision",
+    "team_2": "AEW COLLISION",
+    "team_1_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "team_2_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "event_logo": "https://i.ibb.co/jPLdK3bM/aewlogo24b.png",
+    "src": "",
+    "event_name": "Boxing",
+    "venue": "",
+    "startTime": "2026-12-06T00:00:00Z",
+    "endTime": "2026-12-06T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "HD QUALITY.",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/60709/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
     "id": "f6bf744fb16a4efde0a5",
     "title": "New England Revolution Vs Columbus Crew",
     "team_1": "New England Revolution",
@@ -5250,6 +5075,54 @@
     "reminder_before": 5
   },
   {
+    "id": "265d0cac98cf40d60473",
+    "title": "Indiana Hoosiers Vs UCLA Bruins",
+    "team_1": "Indiana Hoosiers",
+    "team_2": "UCLA Bruins",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4375/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4313/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T01:00:00Z",
+    "endTime": "2026-12-06T04:00:00Z",
+    "servers": [
+      {
+        "server_name": "FOX DEPORTES FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "68b8c781e0b80eda5946",
+    "title": "UTSA Roadrunners Vs North Texas Mean Green",
+    "team_1": "UTSA Roadrunners",
+    "team_2": "North Texas Mean Green",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/188116/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4302/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/32199/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T01:00:00Z",
+    "endTime": "2026-12-06T04:00:00Z",
+    "servers": [
+      {
+        "server_name": "TSN3 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+        "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
     "id": "50a5a1af78d504842a1f",
     "title": "Iowa State Cyclones Vs Purdue Boilermakers",
     "team_1": "Iowa State Cyclones",
@@ -5292,6 +5165,133 @@
         "stream_type": "m3u8",
         "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "9734ef5ea33b71b7dfd6",
+    "title": "Wellington Phoenix Vs Adelaide United",
+    "team_1": "Wellington Phoenix",
+    "team_2": "Adelaide United",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/7568/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2946/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-06T02:00:00Z",
+    "endTime": "2026-12-06T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT2UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0a89b12883f467d3841a",
+    "title": "Cruz Azul Vs CD Toluca",
+    "team_1": "Cruz Azul",
+    "team_2": "CD Toluca",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1947/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/1931/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-06T03:00:00Z",
+    "endTime": "2026-12-06T06:00:00Z",
+    "servers": [
+      {
+        "server_name": "TUDN MEXICO FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
+        "drm_key": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
+        "regionTag": ""
+      },
+      {
+        "server_name": "CANAL5 MX+ FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
+        "drm_key": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "19d7cf150e6f7c5fbe57",
+    "title": "Portland Trail Blazers Vs Memphis Grizzlies",
+    "team_1": "Portland Trail Blazers",
+    "team_2": "Memphis Grizzlies",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3414/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3415/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-06T03:00:00Z",
+    "endTime": "2026-12-06T06:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0fc5c9dda54767922656",
+    "title": "UCLA Bruins Vs Gonzaga Bulldogs",
+    "team_1": "UCLA Bruins",
+    "team_2": "Gonzaga Bulldogs",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34626/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/34620/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-06T04:30:00Z",
+    "endTime": "2026-12-06T07:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "228ce77242a788bd0f28",
+    "title": "Sydney FC Vs Melbourne Victory",
+    "team_1": "Sydney FC",
+    "team_2": "Melbourne Victory",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/5971/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/5970/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-06T06:00:00Z",
+    "endTime": "2026-12-06T09:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT1UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
         "regionTag": ""
       }
     ],
