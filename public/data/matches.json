@@ -753,157 +753,6 @@
     "reminder_before": 5
   },
   {
-    "id": "654224aa5c0bbcf4585a",
-    "title": "FC Dallas Vs St.Louis City",
-    "team_1": "FC Dallas",
-    "team_2": "St.Louis City",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2512/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/407803/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-06T20:30:00Z",
-    "endTime": "2026-12-06T23:30:00Z",
-    "servers": [
-      {
-        "server_name": "FOX1 SPORTS FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
-        "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
-        "regionTag": ""
-      },
-      {
-        "server_name": "FOX DEPORTES FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
-        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "4040076278ec469dea9d",
-    "title": "Arizona Cardinals Vs Philadelphia Eagles",
-    "team_1": "Arizona Cardinals",
-    "team_2": "Philadelphia Eagles",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4412/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4428/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T21:05:00Z",
-    "endTime": "2026-12-07T00:05:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "23b74326765adf0c17da",
-    "title": "Denver Broncos Vs Miami Dolphins",
-    "team_1": "Denver Broncos",
-    "team_2": "Miami Dolphins",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4418/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4287/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T21:05:00Z",
-    "endTime": "2026-12-07T00:05:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "626adb2c4df13096360a",
-    "title": "Minnesota Vikings Vs Carolina Panthers",
-    "team_1": "Minnesota Vikings",
-    "team_2": "Carolina Panthers",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4423/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4415/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T21:25:00Z",
-    "endTime": "2026-12-07T00:25:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "1f2abf496581a769c906",
-    "title": "New England Patriots Vs Buffalo Bills",
-    "team_1": "New England Patriots",
-    "team_2": "Buffalo Bills",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4424/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4414/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-06T21:25:00Z",
-    "endTime": "2026-12-07T00:25:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "5828f15c4afa764b32b1",
-    "title": "Vancouver Whitecaps Vs San Jose Earthquakes",
-    "team_1": "Vancouver Whitecaps",
-    "team_2": "San Jose Earthquakes",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/22010/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/21825/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-06T23:30:00Z",
-    "endTime": "2026-12-07T02:30:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
     "id": "a644d8bdb86a14d52959",
     "title": "Pittsburgh Steelers Vs Houston Texans",
     "team_1": "Pittsburgh Steelers",
@@ -5291,6 +5140,157 @@
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
         "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "654224aa5c0bbcf4585a",
+    "title": "FC Dallas Vs St.Louis City",
+    "team_1": "FC Dallas",
+    "team_2": "St.Louis City",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2512/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/407803/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-06T20:30:00Z",
+    "endTime": "2026-12-06T23:30:00Z",
+    "servers": [
+      {
+        "server_name": "FOX1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+        "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FOX DEPORTES FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "4040076278ec469dea9d",
+    "title": "Arizona Cardinals Vs Philadelphia Eagles",
+    "team_1": "Arizona Cardinals",
+    "team_2": "Philadelphia Eagles",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4412/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4428/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T21:05:00Z",
+    "endTime": "2026-12-07T00:05:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "23b74326765adf0c17da",
+    "title": "Denver Broncos Vs Miami Dolphins",
+    "team_1": "Denver Broncos",
+    "team_2": "Miami Dolphins",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4418/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4287/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T21:05:00Z",
+    "endTime": "2026-12-07T00:05:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "626adb2c4df13096360a",
+    "title": "Minnesota Vikings Vs Carolina Panthers",
+    "team_1": "Minnesota Vikings",
+    "team_2": "Carolina Panthers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4423/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4415/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T21:25:00Z",
+    "endTime": "2026-12-07T00:25:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "1f2abf496581a769c906",
+    "title": "New England Patriots Vs Buffalo Bills",
+    "team_1": "New England Patriots",
+    "team_2": "Buffalo Bills",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4424/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4414/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-06T21:25:00Z",
+    "endTime": "2026-12-07T00:25:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "5828f15c4afa764b32b1",
+    "title": "Vancouver Whitecaps Vs San Jose Earthquakes",
+    "team_1": "Vancouver Whitecaps",
+    "team_2": "San Jose Earthquakes",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/22010/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/21825/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/242/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-06T23:30:00Z",
+    "endTime": "2026-12-07T02:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
         "drm_key": "",
         "regionTag": ""
       }
