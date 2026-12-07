@@ -753,30 +753,6 @@
     "reminder_before": 5
   },
   {
-    "id": "a644d8bdb86a14d52959",
-    "title": "Pittsburgh Steelers Vs Houston Texans",
-    "team_1": "Pittsburgh Steelers",
-    "team_2": "Houston Texans",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4345/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4324/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
-    "src": "",
-    "event_name": "American football",
-    "venue": "",
-    "startTime": "2026-12-07T01:20:00Z",
-    "endTime": "2026-12-07T04:20:00Z",
-    "servers": [
-      {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
     "id": "016cec67b1f0ed567708",
     "title": "Monday Night RAW Vs Monday Night RAW",
     "team_1": "Monday Night RAW",
@@ -5291,6 +5267,30 @@
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
         "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a644d8bdb86a14d52959",
+    "title": "Pittsburgh Steelers Vs Houston Texans",
+    "team_1": "Pittsburgh Steelers",
+    "team_2": "Houston Texans",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4345/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4324/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-07T01:20:00Z",
+    "endTime": "2026-12-07T04:20:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
