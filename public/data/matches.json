@@ -1,23 +1,54 @@
 [
   {
-    "id": "3a75d0835303c5eb9e3a",
-    "title": "ILT20 Vs ILT20",
-    "team_1": "ILT20",
-    "team_2": "ILT20",
-    "team_1_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-    "team_2_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
-    "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "id": "cadeb9370756d4051766",
+    "title": "New Zealand Women Vs Bangladesh Women",
+    "team_1": "New Zealand Women",
+    "team_2": "Bangladesh Women",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/213115/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/187809/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
     "src": "",
     "event_name": "Cricket",
     "venue": "",
-    "startTime": "2026-12-09T14:30:00Z",
-    "endTime": "2026-12-09T17:30:00Z",
+    "startTime": "2026-12-10T03:00:00Z",
+    "endTime": "2026-12-10T06:00:00Z",
+    "servers": [
+      {
+        "server_name": "HD QUALITY",
+        "stream_type": "m3u8",
+        "stream_url": "https://sonyeventsglobal.akamaized.net/hls/live/2120308/criclive1012/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796914741~acl=/*~id=93769389734682261545305009573979~hmac=27f12ef22c73cc3cc70fe130348bc7ecb2f0c52bc95e8b7b4bf3811655d972f3",
+        "drm_key": "",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SonyLiv (Asia)",
+        "stream_type": "m3u8",
+        "stream_url": "https://sonymtmnew-akamaized.pages.dev/hls/live/2120308/criclive1012/ENG/master.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "f6deb7fc46bd639e3a48",
+    "title": "Australia Vs New Zealand",
+    "team_1": "Australia",
+    "team_2": "New Zealand",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/187746/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/187755/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+    "src": "",
+    "event_name": "Cricket",
+    "venue": "",
+    "startTime": "2026-12-10T02:15:00Z",
+    "endTime": "2026-12-10T05:15:00Z",
     "servers": [
       {
         "server_name": "WILLOW FHD",
         "stream_type": "mpd",
-        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rakvsvrqu7/out/v1/e8d15d57424d4ef6acbc991a77a86c48/cenc.mpd",
-        "drm_key": "8e2bf9ed1f33bf58ac7e1d6affeeb2a1:09271b0365720fec2d8d09339453ff01",
+        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd",
+        "drm_key": "8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa",
         "regionTag": ""
       },
       {
@@ -37,15 +68,29 @@
       {
         "server_name": "WILLOW 2",
         "stream_type": "mpd",
-        "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/rakvsvrqu7/out/v1/e8d15d57424d4ef6acbc991a77a86c48/cenc.mpd",
-        "drm_key": "8e2bf9ed1f33bf58ac7e1d6affeeb2a1:09271b0365720fec2d8d09339453ff01",
+        "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vy3sovd0xh/out/v1/64874e6498304db5abd41c1b2553642e/cenc.mpd",
+        "drm_key": "8067349910a113946777931acd90f325:58561157f7f7a3280f912503a0d170aa",
         "regionTag": ""
       },
       {
-        "server_name": "UNITE8 HIN HD",
+        "server_name": "EUROSPORT FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
+        "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+        "regionTag": ""
+      },
+      {
+        "server_name": "LOW QUALITY (USE VPN)",
         "stream_type": "m3u8",
-        "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+        "stream_url": "http://193.47.62.41/hls/A333Q.m3u8",
         "drm_key": "",
+        "regionTag": ""
+      },
+      {
+        "server_name": "TNT2UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
         "regionTag": ""
       },
       {
@@ -54,97 +99,66 @@
         "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
         "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
         "regionTag": ""
-      },
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "7478557c764dfbae0556",
+    "title": "Boston Fleet Vs Ottawa Charge",
+    "team_1": "Boston Fleet",
+    "team_2": "Ottawa Charge",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/501486/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/501479/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/21727/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-10T00:00:00Z",
+    "endTime": "2026-12-10T03:00:00Z",
+    "servers": [
       {
-        "server_name": "FANCODE2 FHD",
+        "server_name": "TSN1 SPORTS FHD",
         "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "9f93249fd681dd656f4e",
-    "title": "Mohun Bagan Super Giant Vs Bengaluru FC",
-    "team_1": "Mohun Bagan Super Giant",
-    "team_2": "Bengaluru FC",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/370834/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/118670/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1900/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T14:00:00Z",
-    "endTime": "2026-12-09T17:00:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "c20548e27495613c2685",
-    "title": "Arkadag FK Vs Al-Jazira",
-    "team_1": "Arkadag FK",
-    "team_2": "Al-Jazira",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/469420/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/8090/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T13:45:00Z",
-    "endTime": "2026-12-09T16:45:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "http://193.47.62.41/hls/HYHYHYAAAAAQQQ.m3u8",
-        "drm_key": "",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+        "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
         "regionTag": ""
       },
       {
-        "server_name": "LOW QUALITY (USE VPN)",
-        "stream_type": "m3u8",
-        "stream_url": "http://193.47.62.41/hls/HYHYHYAAAAAQQQ.m3u8",
-        "drm_key": "",
+        "server_name": "TSN5 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+        "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
         "regionTag": ""
       }
     ],
     "reminder_before": 5
   },
   {
-    "id": "41e559d2169a98725cea",
-    "title": "Gol Gohar Sirjan Vs Al-Muharraq SC",
-    "team_1": "Gol Gohar Sirjan",
-    "team_2": "Al-Muharraq SC",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/275525/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/45474/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+    "id": "04837bd510892020bbf2",
+    "title": "GOLF EVENTO Vs GOLF EVENTO",
+    "team_1": "GOLF EVENTO",
+    "team_2": "GOLF EVENTO",
+    "team_1_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+    "team_2_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
+    "event_logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s",
     "src": "",
-    "event_name": "Football",
+    "event_name": "Other",
     "venue": "",
-    "startTime": "2026-12-09T13:45:00Z",
-    "endTime": "2026-12-09T16:45:00Z",
+    "startTime": "2026-12-10T07:30:00Z",
+    "endTime": "2026-12-10T10:30:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "http://193.47.62.41/hls/KTTTA.m3u8",
-        "drm_key": "",
+        "server_name": "SKY GOLF FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/agdcjco1zo/out/v1/e7aec5bb76ba477b8c5a59213af465ad/cenc.mpd",
+        "drm_key": "5583887653a2df2531c22aa784c3f5fc:ab47a175b1912a7985daab1ac3ea160a",
         "regionTag": ""
       },
       {
-        "server_name": "LOW QUALITY (USE VPN)",
+        "server_name": "Golf Channel - HD",
         "stream_type": "m3u8",
-        "stream_url": "http://193.47.62.41/hls/KTTTA.m3u8",
+        "stream_url": "https://dash3.antik.sk/live/test_golf_channel/playlist.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -152,7 +166,7 @@
     "reminder_before": 5
   },
   {
-    "id": "4fb273b38f6ae7099282",
+    "id": "281df39360fd4c656788",
     "title": "South Africa Women Vs India Women",
     "team_1": "South Africa Women",
     "team_2": "India Women",
@@ -162,23 +176,9 @@
     "src": "",
     "event_name": "Cricket",
     "venue": "",
-    "startTime": "2026-12-09T08:00:00Z",
-    "endTime": "2026-12-09T11:00:00Z",
+    "startTime": "2026-12-10T08:00:00Z",
+    "endTime": "2026-12-10T11:00:00Z",
     "servers": [
-      {
-        "server_name": "WILLOW FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd",
-        "drm_key": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1",
-        "regionTag": ""
-      },
-      {
-        "server_name": "WILLOW 2",
-        "stream_type": "mpd",
-        "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/s5dn9w3vqh/out/v1/df7e48e8633c40c5af68f8aa9ca43214/cenc.mpd",
-        "drm_key": "85751dd6b56c7831909a5e290646b585:6604d5607c2c316bc6a35cd02cb933c1",
-        "regionTag": ""
-      },
       {
         "server_name": "SKY CRICKET FHD",
         "stream_type": "m3u8",
@@ -190,186 +190,66 @@
     "reminder_before": 5
   },
   {
-    "id": "0c27deba0adc0bc92b01",
-    "title": "Al Nahda SC Vs Al Faisaly SC",
-    "team_1": "Al Nahda SC",
-    "team_2": "Al Faisaly SC",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/40648/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/47482/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+    "id": "492c8be6513c3f227720",
+    "title": "DARTS PDC Vs DARTS PDC",
+    "team_1": "DARTS PDC",
+    "team_2": "DARTS PDC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
+    "event_logo": "https://img.sofascore.com/api/v1/unique-tournament/751/image",
     "src": "",
-    "event_name": "Football",
+    "event_name": "Other",
     "venue": "",
-    "startTime": "2026-12-09T16:00:00Z",
-    "endTime": "2026-12-09T19:00:00Z",
+    "startTime": "2026-12-10T09:00:00Z",
+    "endTime": "2026-12-10T12:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
+        "server_name": "NOVA2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+        "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
         "regionTag": ""
       }
     ],
     "reminder_before": 5
   },
   {
-    "id": "aeb4375848eda8cc7cf4",
-    "title": "Al-Rayyan Vs Al-Taawoun",
-    "team_1": "Al-Rayyan",
-    "team_2": "Al-Taawoun",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/40660/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/56021/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+    "id": "40de6eee3b11c28ee571",
+    "title": "Water SPORTS Vs Water SPORTS",
+    "team_1": "Water SPORTS",
+    "team_2": "Water SPORTS",
+    "team_1_logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+    "team_2_logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
+    "event_logo": "https://static.vecteezy.com/system/resources/previews/024/319/411/non_2x/kayak-water-sport-logo-template-illustration-vector.jpg",
     "src": "",
-    "event_name": "Football",
+    "event_name": "Other",
     "venue": "",
-    "startTime": "2026-12-09T16:00:00Z",
-    "endTime": "2026-12-09T19:00:00Z",
+    "startTime": "2026-12-10T11:15:00Z",
+    "endTime": "2026-12-10T14:15:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
+        "server_name": "Link 1",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
         "regionTag": ""
       }
     ],
     "reminder_before": 5
   },
   {
-    "id": "4c80af1c09c21363143f",
-    "title": "Al Khaldiya Vs Al Kuwait SC",
-    "team_1": "Al Khaldiya",
-    "team_2": "Al Kuwait SC",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/371631/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/32525/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
+    "id": "1f002cca337196a136b7",
+    "title": "Lion City Sailors Vs Persib Bandung",
+    "team_1": "Lion City Sailors",
+    "team_2": "Persib Bandung",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3041/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/64289/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T16:00:00Z",
-    "endTime": "2026-12-09T19:00:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "e2aadaa6d15b700eebaf",
-    "title": "Al-Wahda FC Vs Nasaf Qarshi",
-    "team_1": "Al-Wahda FC",
-    "team_2": "Nasaf Qarshi",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/264115/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/34017/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/668/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T16:00:00Z",
-    "endTime": "2026-12-09T19:00:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "4377bb950320f29cf7aa",
-    "title": "Real Club Deportivo de A Coruña Vs Real Sociedad",
-    "team_1": "Real Club Deportivo de A Coruña",
-    "team_2": "Real Sociedad",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/262253/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/77897/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T17:00:00Z",
-    "endTime": "2026-12-09T20:00:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "153edfadea723ef684a9",
-    "title": "ŠK Slovan Bratislava Vs Shakhtar Donetsk",
-    "team_1": "ŠK Slovan Bratislava",
-    "team_2": "Shakhtar Donetsk",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2404/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/3313/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T17:45:00Z",
-    "endTime": "2026-12-09T20:45:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "912535dec6aefb1e49db",
-    "title": "Real Betis Vs Como",
-    "team_1": "Real Betis",
-    "team_2": "Como",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2816/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2704/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T17:45:00Z",
-    "endTime": "2026-12-09T20:45:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "2f3241d68bf8d50e257b",
-    "title": "MT Melsungen Vs Aalborg Håndbold",
-    "team_1": "MT Melsungen",
-    "team_2": "Aalborg Håndbold",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/4007/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/4085/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/30/image/dark",
-    "src": "",
-    "event_name": "Handball",
-    "venue": "",
-    "startTime": "2026-12-09T17:45:00Z",
-    "endTime": "2026-12-09T20:45:00Z",
+    "startTime": "2026-12-10T11:30:00Z",
+    "endTime": "2026-12-10T14:30:00Z",
     "servers": [
       {
         "server_name": "SERVER TV+ HD",
@@ -382,23 +262,23 @@
     "reminder_before": 5
   },
   {
-    "id": "63a0aaa830024cc294ef",
-    "title": "Hellas Verona Vs US Avellino 1912",
-    "team_1": "Hellas Verona",
-    "team_2": "US Avellino 1912",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2701/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2730/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+    "id": "e875bbc6adc06cc251e3",
+    "title": "Johor Darul Ta'zim Vs Shan United",
+    "team_1": "Johor Darul Ta'zim",
+    "team_2": "Shan United",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3327/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/69658/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T18:00:00Z",
-    "endTime": "2026-12-09T21:00:00Z",
+    "startTime": "2026-12-10T12:00:00Z",
+    "endTime": "2026-12-10T15:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -406,23 +286,23 @@
     "reminder_before": 5
   },
   {
-    "id": "a9e8e1e8a1c8f03c9ff7",
-    "title": "SD Eibar Vs Logroño United",
-    "team_1": "SD Eibar",
-    "team_2": "Logroño United",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/362904/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/861598/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+    "id": "fa49b89023b35ea23e17",
+    "title": "Công An Hà Nội Vs Preah Khan Reach Svay Rieng FC",
+    "team_1": "Công An Hà Nội",
+    "team_2": "Preah Khan Reach Svay Rieng FC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/193616/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/153474/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/28308/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T18:00:00Z",
-    "endTime": "2026-12-09T21:00:00Z",
+    "startTime": "2026-12-10T12:30:00Z",
+    "endTime": "2026-12-10T15:30:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -430,23 +310,23 @@
     "reminder_before": 5
   },
   {
-    "id": "13644b4ecfaacb8f6557",
-    "title": "Rayo Vallecano Vs Athletic Club",
-    "team_1": "Rayo Vallecano",
-    "team_2": "Athletic Club",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2818/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2825/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/8/image/dark",
+    "id": "7f840e61fb69edd6c4c4",
+    "title": "Abha Vs Al-Riyadh",
+    "team_1": "Abha",
+    "team_2": "Al-Riyadh",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/168090/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/168088/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T12:30:00Z",
+    "endTime": "2026-12-10T15:30:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -454,23 +334,161 @@
     "reminder_before": 5
   },
   {
-    "id": "800893152bad1cf2d03f",
-    "title": "Arezzo Vs Cesena",
-    "team_1": "Arezzo",
-    "team_2": "Cesena",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2731/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2742/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+    "id": "763c7c769e0ea89719f9",
+    "title": "Spain U17 Vs Senegal U17",
+    "team_1": "Spain U17",
+    "team_2": "Senegal U17",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/22479/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/323076/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T13:00:00Z",
+    "endTime": "2026-12-10T16:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "TSN3 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+        "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FOX2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "febd42276d05ef103f92",
+    "title": "BIATHLON Vs BIATHLON",
+    "team_1": "BIATHLON",
+    "team_2": "BIATHLON",
+    "team_1_logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "team_2_logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "event_logo": "https://www.shutterstock.com/image-vector/biathlon-race-isolated-vector-silhouette-260nw-2511958219.jpg",
+    "src": "",
+    "event_name": "Other",
+    "venue": "",
+    "startTime": "2026-12-10T13:00:00Z",
+    "endTime": "2026-12-10T16:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT4UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "1777f2994916691043c9",
+    "title": "Snooker Vs Snooker",
+    "team_1": "Snooker",
+    "team_2": "Snooker",
+    "team_1_logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+    "team_2_logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+    "event_logo": "https://pbs.twimg.com/profile_images/1818178290231787520/UgacIQ2j_400x400.jpg",
+    "src": "",
+    "event_name": "Other",
+    "venue": "",
+    "startTime": "2026-12-10T13:00:00Z",
+    "endTime": "2026-12-10T16:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT3UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "regionTag": ""
+      },
+      {
+        "server_name": "TNT1UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a764b37b05cc0a8153c1",
+    "title": "TENNIS | EVENTO Vs TENNIS | EVENTO",
+    "team_1": "TENNIS | EVENTO",
+    "team_2": "TENNIS | EVENTO",
+    "team_1_logo": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+    "team_2_logo": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+    "event_logo": "https://i.ibb.co/jPv7P49q/Sktenn.png",
+    "src": "",
+    "event_name": "Other",
+    "venue": "",
+    "startTime": "2026-12-10T13:00:00Z",
+    "endTime": "2026-12-10T16:00:00Z",
+    "servers": [
+      {
+        "server_name": "TSN1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+        "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+        "regionTag": ""
+      },
+      {
+        "server_name": "TSN4 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+        "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "780ee586ea839e090daf",
+    "title": "ILT20 Vs ILT20",
+    "team_1": "ILT20",
+    "team_2": "ILT20",
+    "team_1_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "team_2_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "event_logo": "https://thumb.wikimedia.org/wikipedia/en/thumb/8/80/International_League_T20_logo.svg/330px-International_League_T20_logo.svg.png",
+    "src": "",
+    "event_name": "Cricket",
+    "venue": "",
+    "startTime": "2026-12-10T14:00:00Z",
+    "endTime": "2026-12-10T17:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT2UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FANCODE2 FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+        "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FANCODE1 FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/mkhyo2kxny/out/v1/aefca6420f944a9482e117f315de535f/cenc.mpd",
+        "drm_key": "59410808ba6e9198106152d447b84b3b:06cdafdbc983147a5e19f6f3fac21e47",
+        "regionTag": ""
+      },
+      {
+        "server_name": "UNITE8 HIN HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -478,23 +496,23 @@
     "reminder_before": 5
   },
   {
-    "id": "b1fd660f315e183e5238",
-    "title": "Palermo Vs Cremonese",
-    "team_1": "Palermo",
-    "team_2": "Cremonese",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2715/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2761/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+    "id": "79c18a0bd81ba07f8bf6",
+    "title": "Al Faisaly Vs Al-Khaleej",
+    "team_1": "Al Faisaly",
+    "team_2": "Al-Khaleej",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/56035/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/167228/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T14:45:00Z",
+    "endTime": "2026-12-10T17:45:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -502,23 +520,54 @@
     "reminder_before": 5
   },
   {
-    "id": "32412f4eb26aa33056fc",
-    "title": "Catanzaro Vs Virtus Entella",
-    "team_1": "Catanzaro",
-    "team_2": "Virtus Entella",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2796/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/43680/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+    "id": "143e552ddf3b13d16b48",
+    "title": "France U17 Vs Italy U17",
+    "team_1": "France U17",
+    "team_2": "Italy U17",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/22474/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/22616/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T15:00:00Z",
+    "endTime": "2026-12-10T18:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "TSN3 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+        "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FOX2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "6832fd1a59ba0701695b",
+    "title": "FC Kairat Almaty Vs Universitatea Craiova",
+    "team_1": "FC Kairat Almaty",
+    "team_2": "Universitatea Craiova",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/5172/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/116223/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T15:30:00Z",
+    "endTime": "2026-12-10T18:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -526,23 +575,23 @@
     "reminder_before": 5
   },
   {
-    "id": "767b349b383bd23dd0a6",
-    "title": "Empoli Vs Südtirol",
-    "team_1": "Empoli",
-    "team_2": "Südtirol",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2705/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2760/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/53/image/dark",
+    "id": "598e8abb691a4bc205ef",
+    "title": "South Africa Vs Bangladesh",
+    "team_1": "South Africa",
+    "team_2": "Bangladesh",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/187747/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/187744/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11191/image/dark",
     "src": "",
-    "event_name": "Football",
+    "event_name": "Cricket",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T16:00:00Z",
+    "endTime": "2026-12-10T19:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SKY CRICKET FHD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://bl.rutube.ru/livestream/7c13a51576b9ff2601f08f5d57dd5169/index.m3u8?s=uiXES2ePt7xTpQnbJxn7Dg&e=2074684474&scheme=https",
         "drm_key": "",
         "regionTag": ""
       }
@@ -550,23 +599,44 @@
     "reminder_before": 5
   },
   {
-    "id": "1600db4fa0fd22f58dae",
-    "title": "Sevilla FC Vs Granada Club de Fútbol",
-    "team_1": "Sevilla FC",
-    "team_2": "Granada Club de Fútbol",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/77903/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/114819/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1127/image/dark",
+    "id": "91f2da07393f88d25519",
+    "title": "Horse Racing Vs Horse Racing",
+    "team_1": "Horse Racing",
+    "team_2": "Horse Racing",
+    "team_1_logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "team_2_logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
+    "event_logo": "https://pbs.twimg.com/profile_images/1597146257889312773/b_9FkAVp_400x400.jpg",
     "src": "",
-    "event_name": "Football",
+    "event_name": "Other",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T17:00:00Z",
+    "endTime": "2026-12-10T20:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "FOX2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
+        "drm_key": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FOX1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+        "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "regionTag": ""
+      },
+      {
+        "server_name": "HORSE TV",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://a-cdn.klowdtv.com/live2/horsetv_720p/playlist.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      },
+      {
+        "server_name": "HNC Australia",
+        "stream_type": "m3u8",
+        "stream_url": "https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -574,46 +644,478 @@
     "reminder_before": 5
   },
   {
-    "id": "04d4cf9c78a9c531b590",
-    "title": "Openjobmetis Varese Vs Bamberg Baskets",
-    "team_1": "Openjobmetis Varese",
-    "team_2": "Bamberg Baskets",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/3576/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/7779/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9357/image/dark",
+    "id": "26085bf6ba7194578377",
+    "title": "Diriyah Vs Al-Fayha",
+    "team_1": "Diriyah",
+    "team_2": "Al-Fayha",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/853574/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/168094/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:30:00Z",
+    "endTime": "2026-12-10T20:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "61394625bf0026f35024",
+    "title": "Kuopion Palloseura Vs CSKA Sofia",
+    "team_1": "Kuopion Palloseura",
+    "team_2": "CSKA Sofia",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2244/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3275/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "44567ae64735f692f267",
+    "title": "FC Iberia 1999 Vs FK Crvena zvezda",
+    "team_1": "FC Iberia 1999",
+    "team_2": "FK Crvena zvezda",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/116312/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/5149/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "be9f1b79497b8534a769",
+    "title": "FC København Vs FC Lugano",
+    "team_1": "FC København",
+    "team_2": "FC Lugano",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1284/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2443/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "e1050d6b949b54be07c4",
+    "title": "Getafe Vs Inter Club d'Escaldes",
+    "team_1": "Getafe",
+    "team_2": "Inter Club d'Escaldes",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2859/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/37946/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "fcb335c035061c3985c2",
+    "title": "Lincoln Red Imps Vs FC Midtjylland",
+    "team_1": "Lincoln Red Imps",
+    "team_2": "FC Midtjylland",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/126304/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/1289/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "2043901ea39e694cc0f3",
+    "title": "Trabzonspor Vs FK Jablonec",
+    "team_1": "Trabzonspor",
+    "team_2": "FK Jablonec",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3051/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2205/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "d6bcd117b4dcc7ea5345",
+    "title": "Riga FC Vs Atalanta",
+    "team_1": "Riga FC",
+    "team_2": "Atalanta",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/162368/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2686/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "6ce21b8fe63198335f24",
+    "title": "SC Freiburg Vs Panathinaikos FC",
+    "team_1": "SC Freiburg",
+    "team_2": "Panathinaikos FC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2538/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3248/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "5291b9cfbd82c62f42e7",
+    "title": "SK Brann Vs Sporting Braga",
+    "team_1": "SK Brann",
+    "team_2": "Sporting Braga",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1159/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2999/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "141a6f34ae98456f5da2",
+    "title": "AZ Alkmaar Vs SK Sturm Graz",
+    "team_1": "AZ Alkmaar",
+    "team_2": "SK Sturm Graz",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2950/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2051/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "3666c584842bfd6798a2",
+    "title": "FC Ararat-Armenia Vs NEC Nijmegen",
+    "team_1": "FC Ararat-Armenia",
+    "team_2": "NEC Nijmegen",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/262229/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2962/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "c4aa78cf5b41dba95e46",
+    "title": "Jagiellonia Białystok Vs Crystal Palace",
+    "team_1": "Jagiellonia Białystok",
+    "team_2": "Crystal Palace",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/7691/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/7/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "TNT1UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "7d2ebfec5f0cf9c49b15",
+    "title": "NK Celje Vs Olympiacos FC",
+    "team_1": "NK Celje",
+    "team_2": "Olympiacos FC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2413/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3245/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "aa51beccaa5f384087ff",
+    "title": "Hapoel Be'er Sheva Vs Juventus",
+    "team_1": "Hapoel Be'er Sheva",
+    "team_2": "Juventus",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/5202/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2687/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "15797d534f9b22416cc8",
+    "title": "RSC Anderlecht Vs TSG Hoffenheim",
+    "team_1": "RSC Anderlecht",
+    "team_2": "TSG Hoffenheim",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2900/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2569/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "6c90cce175a8aec60d72",
+    "title": "Omonia Nicosia Vs Celtic",
+    "team_1": "Omonia Nicosia",
+    "team_2": "Celtic",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3395/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2352/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "TNT4UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "b35929e43f072f9d196d",
+    "title": "Stade Rennais Vs GNK Dinamo Zagreb",
+    "team_1": "Stade Rennais",
+    "team_2": "GNK Dinamo Zagreb",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1658/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2032/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "2dcf13377998ec667ee6",
+    "title": "Olympique de Marseille Vs Celta Vigo",
+    "team_1": "Olympique de Marseille",
+    "team_2": "Celta Vigo",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1641/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2821/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "777657423f3c4417cf4e",
+    "title": "Fenerbahçe Tarfin Vs Anadolu Efes",
+    "team_1": "Fenerbahçe Tarfin",
+    "team_2": "Anadolu Efes",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3514/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3515/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
     "src": "",
     "event_name": "Basketball",
     "venue": "",
-    "startTime": "2026-12-09T19:00:00Z",
-    "endTime": "2026-12-09T22:00:00Z",
+    "startTime": "2026-12-10T17:45:00Z",
+    "endTime": "2026-12-10T20:45:00Z",
     "servers": [
       {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "6bc560a8539f19301721",
-    "title": "Derby County Vs Bristol City",
-    "team_1": "Derby County",
-    "team_2": "Bristol City",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/27/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/58/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T19:45:00Z",
-    "endTime": "2026-12-09T22:45:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
         "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
         "drm_key": "",
         "regionTag": ""
@@ -622,66 +1124,162 @@
     "reminder_before": 5
   },
   {
-    "id": "fd260ef3f5809a5f78a8",
-    "title": "Preston North End Vs Portsmouth",
-    "team_1": "Preston North End",
-    "team_2": "Portsmouth",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/21/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T19:45:00Z",
-    "endTime": "2026-12-09T22:45:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "ee09f4c96c8fec30e0d2",
-    "title": "Lincoln City Vs Stoke City",
-    "team_1": "Lincoln City",
-    "team_2": "Stoke City",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/92/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/29/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T19:45:00Z",
-    "endTime": "2026-12-09T22:45:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "e1d79ee1ae911fbfd33a",
-    "title": "FC Barcelona HB Vs SC Magdeburg",
-    "team_1": "FC Barcelona HB",
-    "team_2": "SC Magdeburg",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/3974/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/3982/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/30/image/dark",
+    "id": "632bbc4f9e88f4994369",
+    "title": "Rhein Neckar Löwen Vs HC Erlangen",
+    "team_1": "Rhein Neckar Löwen",
+    "team_2": "HC Erlangen",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4004/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/6288/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/149/image/dark",
     "src": "",
     "event_name": "Handball",
     "venue": "",
-    "startTime": "2026-12-09T19:45:00Z",
-    "endTime": "2026-12-09T22:45:00Z",
+    "startTime": "2026-12-10T18:00:00Z",
+    "endTime": "2026-12-10T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "NOVA1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+        "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "b9f1b0eddd81b783d2ea",
+    "title": "Kauno Žalgiris Vs Kosner Baskonia",
+    "team_1": "Kauno Žalgiris",
+    "team_2": "Kosner Baskonia",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/6662/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3553/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T18:00:00Z",
+    "endTime": "2026-12-10T21:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "427c79094d735aa27c7c",
+    "title": "Hapoel Tel-Aviv Vs LDLC ASVEL Lyon-Villeurbanne",
+    "team_1": "Hapoel Tel-Aviv",
+    "team_2": "LDLC ASVEL Lyon-Villeurbanne",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/82179/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3536/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T18:45:00Z",
+    "endTime": "2026-12-10T21:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "43e3fcc93837427b456a",
+    "title": "EA7 Emporio Armani Milano Vs Bayern München",
+    "team_1": "EA7 Emporio Armani Milano",
+    "team_2": "Bayern München",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3580/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/26071/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T19:30:00Z",
+    "endTime": "2026-12-10T22:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "78f377b1a0eb2751c3ae",
+    "title": "Valencia Basket Vs KK Crvena zvezda",
+    "team_1": "Valencia Basket",
+    "team_2": "KK Crvena zvezda",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3545/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/57183/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T19:30:00Z",
+    "endTime": "2026-12-10T22:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "611160898fec2f2b388d",
+    "title": "Paris Basketball Vs Real Madrid",
+    "team_1": "Paris Basketball",
+    "team_2": "Real Madrid",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/295374/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3540/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/138/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T19:45:00Z",
+    "endTime": "2026-12-10T22:45:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "1ec65147df3901430e68",
+    "title": "HNK Hajduk Split Vs FC Nordsjælland",
+    "team_1": "HNK Hajduk Split",
+    "team_2": "FC Nordsjælland",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2036/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/1292/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
         "server_name": "SERVER TV+ HD",
@@ -694,23 +1292,71 @@
     "reminder_before": 5
   },
   {
-    "id": "6eef4ecd5b137bb28da5",
-    "title": "FC Andorra Vs Mallorca",
-    "team_1": "FC Andorra",
-    "team_2": "Mallorca",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/324871/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2826/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+    "id": "b2d5acdbcbbc8456e7ba",
+    "title": "Brighton & Hove Albion Vs AS Monaco",
+    "team_1": "Brighton & Hove Albion",
+    "team_2": "AS Monaco",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/30/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/1653/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "TNT3UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a6ea45d318a8536e6a01",
+    "title": "Heart of Midlothian Vs FK Borac Banja Luka",
+    "team_1": "Heart of Midlothian",
+    "team_2": "FK Borac Banja Luka",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2353/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/5235/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
+    "servers": [
+      {
+        "server_name": "TNT4UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1/f5fde318678f4f7583bf27b7231bde1f/cenc.mpd",
+        "drm_key": "fa34fa8c90336dd528c7a23871cad1fe:552a78d1aeb74f1650d68255c5749408",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "c084ea2d8d96d9aba290",
+    "title": "FC Thun Vs KAA Gent",
+    "team_1": "FC Thun",
+    "team_2": "KAA Gent",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2454/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2903/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -718,23 +1364,23 @@
     "reminder_before": 5
   },
   {
-    "id": "40657ffda0817475e98e",
-    "title": "Granada Vs CD Tenerife",
-    "team_1": "Granada",
-    "team_2": "CD Tenerife",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/33779/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2822/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+    "id": "f901ad7fce2665fe6e5d",
+    "title": "AGF Vs FC Twente",
+    "team_1": "AGF",
+    "team_2": "FC Twente",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1291/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2955/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -742,23 +1388,23 @@
     "reminder_before": 5
   },
   {
-    "id": "0af8c6d972e78fb8d2bf",
-    "title": "CD Castellón Vs Eibar",
-    "team_1": "CD Castellón",
-    "team_2": "Eibar",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/5067/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2839/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/54/image/dark",
+    "id": "a268a0ccfbdf0cd41bc8",
+    "title": "Sint-Truidense VV Vs AFC Ajax",
+    "team_1": "Sint-Truidense VV",
+    "team_2": "AFC Ajax",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2895/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2953/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -766,23 +1412,23 @@
     "reminder_before": 5
   },
   {
-    "id": "d34d4fd1bc9e5835c714",
-    "title": "Borussia Dortmund Vs Inter",
-    "team_1": "Borussia Dortmund",
-    "team_2": "Inter",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2673/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2697/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "82334ef359296131451b",
+    "title": "Mjällby AIF Vs Pafos FC",
+    "team_1": "Mjällby AIF",
+    "team_2": "Pafos FC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1783/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/171626/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -790,23 +1436,23 @@
     "reminder_before": 5
   },
   {
-    "id": "e939907a7d092af122c2",
-    "title": "LASK Vs Fenerbahçe",
-    "team_1": "LASK",
-    "team_2": "Fenerbahçe",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2058/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/3052/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "cc3f909af13c23e39ed7",
+    "title": "KF Egnatia Vs FK Kauno Žalgiris",
+    "team_1": "KF Egnatia",
+    "team_2": "FK Kauno Žalgiris",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/264619/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/80741/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/17015/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -814,23 +1460,47 @@
     "reminder_before": 5
   },
   {
-    "id": "090e1e584c71b44a8ab7",
-    "title": "Arsenal Vs Real Madrid",
-    "team_1": "Arsenal",
-    "team_2": "Real Madrid",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/42/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2829/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "add594ce3c41b7dc987d",
+    "title": "AC Milan Vs Sunderland",
+    "team_1": "AC Milan",
+    "team_2": "Sunderland",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2692/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/41/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "TNT2UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "f3a147e681e241949d94",
+    "title": "Levski Sofia Vs Lillestrøm SK",
+    "team_1": "Levski Sofia",
+    "team_2": "Lillestrøm SK",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3273/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/664/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -838,23 +1508,23 @@
     "reminder_before": 5
   },
   {
-    "id": "050b642b3bb1f0d11e0d",
-    "title": "PSV Eindhoven Vs Atlético Madrid",
-    "team_1": "PSV Eindhoven",
-    "team_2": "Atlético Madrid",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2952/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/2836/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "a4dc7cd81bedc940e2c0",
+    "title": "Lech Poznań Vs Ferencváros TC",
+    "team_1": "Lech Poznań",
+    "team_2": "Ferencváros TC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3121/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/1925/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -862,23 +1532,23 @@
     "reminder_before": 5
   },
   {
-    "id": "c0b3c6bbe1356b5f71e2",
-    "title": "Liverpool FC Vs FC Porto",
-    "team_1": "Liverpool FC",
-    "team_2": "FC Porto",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/44/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/3002/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "af484117d553e3f03f2d",
+    "title": "Bournemouth Vs FC Viktoria Plzeň",
+    "team_1": "Bournemouth",
+    "team_2": "FC Viktoria Plzeň",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/60/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4502/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -886,23 +1556,23 @@
     "reminder_before": 5
   },
   {
-    "id": "e73a68a08336370c394c",
-    "title": "VfB Stuttgart Vs LOSC Lille",
-    "team_1": "VfB Stuttgart",
-    "team_2": "LOSC Lille",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/2677/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/1643/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "1d7e42cc0675d2a11a18",
+    "title": "Bayer 04 Leverkusen Vs Beşiktaş JK",
+    "team_1": "Bayer 04 Leverkusen",
+    "team_2": "Beşiktaş JK",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2681/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3050/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -910,23 +1580,23 @@
     "reminder_before": 5
   },
   {
-    "id": "97cceb88f7d40684c39e",
-    "title": "RC Lens Vs Bodø/Glimt",
-    "team_1": "RC Lens",
-    "team_2": "Bodø/Glimt",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/1648/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/656/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/7/image/dark",
+    "id": "cd46e7be6d970c77ac33",
+    "title": "Benfica Vs OFI Crete",
+    "team_1": "Benfica",
+    "team_2": "OFI Crete",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3006/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3241/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -934,23 +1604,23 @@
     "reminder_before": 5
   },
   {
-    "id": "9bfc58bcfd2b03a19c61",
-    "title": "Southampton Vs Burnley",
-    "team_1": "Southampton",
-    "team_2": "Burnley",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/45/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/6/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/18/image/dark",
+    "id": "6d774645517da5066efb",
+    "title": "Olympique Lyonnais Vs Royale Union Saint-Gilloise",
+    "team_1": "Olympique Lyonnais",
+    "team_2": "Royale Union Saint-Gilloise",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1649/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4860/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-09T20:00:00Z",
-    "endTime": "2026-12-09T23:00:00Z",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -958,13 +1628,1026 @@
     "reminder_before": 5
   },
   {
-    "id": "cc9edc5e21f479a86f76",
-    "title": "Club Deportes Antofagasta Vs San Luis de Quillota",
-    "team_1": "Club Deportes Antofagasta",
-    "team_2": "San Luis de Quillota",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/5601/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/39220/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1240/image/dark",
+    "id": "4dc7a399bd49412c2c14",
+    "title": "Real Sociedad Vs Torreense",
+    "team_1": "Real Sociedad",
+    "team_2": "Torreense",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2824/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/25787/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "09d776086f28bda74064",
+    "title": "Red Bull Salzburg Vs AC Sparta Praha",
+    "team_1": "Red Bull Salzburg",
+    "team_2": "AC Sparta Praha",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2046/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/2218/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/679/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "ddfeb24540149d105152",
+    "title": "VakıfBank Vs Sesi Vôlei Bauru",
+    "team_1": "VakıfBank",
+    "team_2": "Sesi Vôlei Bauru",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/25962/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/299986/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/860/image/dark",
+    "src": "",
+    "event_name": "Volleyball",
+    "venue": "",
+    "startTime": "2026-12-10T20:00:00Z",
+    "endTime": "2026-12-10T23:00:00Z",
+    "servers": [
+      {
+        "server_name": "SPORTV2 BR+ FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd",
+        "drm_key": "9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a246a4dbb8843de089e6",
+    "title": "TNA iMPACT Vs TNA iMPACT",
+    "team_1": "TNA iMPACT",
+    "team_2": "TNA iMPACT",
+    "team_1_logo": "https://i.ibb.co/RkFszNyM/20260313-082317.png",
+    "team_2_logo": "https://i.ibb.co/RkFszNyM/20260313-082317.png",
+    "event_logo": "https://i.ibb.co/RkFszNyM/20260313-082317.png",
+    "src": "",
+    "event_name": "Boxing",
+    "venue": "",
+    "startTime": "2026-12-10T20:30:00Z",
+    "endTime": "2026-12-10T23:30:00Z",
+    "servers": [
+      {
+        "server_name": "FHD QUALITY",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wgd1hgui8j/out/v1/5a8f361959cc446c8d0f419884351dc0/cenc.mpd",
+        "drm_key": "0b3078f110af847bcbd17f0055ebdfe3:7a508691533bb75e71ec2e2cd694459d",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "abcfebb61a6f30fc7665",
+    "title": "Club Xelajü Vs Antigua Guatemala",
+    "team_1": "Club Xelajü",
+    "team_2": "Antigua Guatemala",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/7026/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/unique-tournament/11619/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11619/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T21:00:00Z",
+    "endTime": "2026-12-11T00:00:00Z",
+    "servers": [
+      {
+        "server_name": "FOX DEPORTES FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "34c41d1976ff362f7207",
+    "title": "West Indies Women Vs Pakistan Women",
+    "team_1": "West Indies Women",
+    "team_2": "Pakistan Women",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/213120/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/187808/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11222/image/dark",
+    "src": "",
+    "event_name": "Cricket",
+    "venue": "",
+    "startTime": "2026-12-10T22:30:00Z",
+    "endTime": "2026-12-11T01:30:00Z",
+    "servers": [
+      {
+        "server_name": "TNT2UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "8cbc8f8cab7624cb395a",
+    "title": "Washington Wizards Vs Indiana Pacers",
+    "team_1": "Washington Wizards",
+    "team_2": "Indiana Pacers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3431/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3419/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "da40db0ef46d207372d0",
+    "title": "Charlotte Hornets Vs New York Knicks",
+    "team_1": "Charlotte Hornets",
+    "team_2": "New York Knicks",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3430/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3421/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "5fb806e0ca667b8725e1",
+    "title": "Orlando Magic Vs Chicago Bulls",
+    "team_1": "Orlando Magic",
+    "team_2": "Chicago Bulls",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3437/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3409/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a32271c3c1bf1917ece9",
+    "title": "Philadelphia 76ers Vs Detroit Pistons",
+    "team_1": "Philadelphia 76ers",
+    "team_2": "Detroit Pistons",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3420/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3424/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "4b940d736b044d9aebc7",
+    "title": "Florida Panthers Vs Pittsburgh Penguins",
+    "team_1": "Florida Panthers",
+    "team_2": "Pittsburgh Penguins",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3687/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3697/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "54c36b13fdbda575efc9",
+    "title": "Buffalo Sabres Vs Edmonton Oilers",
+    "team_1": "Buffalo Sabres",
+    "team_2": "Edmonton Oilers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3678/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3686/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "75141385c913306ad090",
+    "title": "Montréal Canadiens Vs Anaheim Ducks",
+    "team_1": "Montréal Canadiens",
+    "team_2": "Anaheim Ducks",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3690/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3675/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "TSN2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd",
+        "drm_key": "85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "8d0b8bcbfd6ff51611ca",
+    "title": "Columbus Blue Jackets Vs Minnesota Wild",
+    "team_1": "Columbus Blue Jackets",
+    "team_2": "Minnesota Wild",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3683/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3689/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "61bac2b9a1cb22b6b0ba",
+    "title": "New York Islanders Vs Calgary Flames",
+    "team_1": "New York Islanders",
+    "team_2": "Calgary Flames",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3703/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3679/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "3501448c5d1c09560319",
+    "title": "Tampa Bay Lightning Vs Boston Bruins",
+    "team_1": "Tampa Bay Lightning",
+    "team_2": "Boston Bruins",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3694/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3677/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "NOVA1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+        "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "bdc162f006b7e816e2c0",
+    "title": "Ottawa Senators Vs Vegas Golden Knights",
+    "team_1": "Ottawa Senators",
+    "team_2": "Vegas Golden Knights",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3700/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/257523/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "TSN5 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+        "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+        "regionTag": ""
+      },
+      {
+        "server_name": "PREMIERE2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+        "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "4255c467c5fd5d691fc8",
+    "title": "Winnipeg Jets Vs Chicago Blackhawks",
+    "team_1": "Winnipeg Jets",
+    "team_2": "Chicago Blackhawks",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3676/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3681/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "TSN3 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd",
+        "drm_key": "d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "c39107fb308ca53ec69d",
+    "title": "Iowa Hawkeyes Vs Iowa State Cyclones",
+    "team_1": "Iowa Hawkeyes",
+    "team_2": "Iowa State Cyclones",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/86816/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/66362/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:00:00Z",
+    "endTime": "2026-12-11T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "FOX1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+        "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "673a429a3c5fc8d9016f",
+    "title": "Brooklyn Nets Vs New Orleans Pelicans",
+    "team_1": "Brooklyn Nets",
+    "team_2": "New Orleans Pelicans",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3436/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/5539/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:30:00Z",
+    "endTime": "2026-12-11T03:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "a5a81f5cce95f29133e8",
+    "title": "Miami Heat Vs Cleveland Cavaliers",
+    "team_1": "Miami Heat",
+    "team_2": "Cleveland Cavaliers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3435/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3432/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T00:30:00Z",
+    "endTime": "2026-12-11T03:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "8d6953ba79eaf7b11d76",
+    "title": "Dallas Mavericks Vs Portland Trail Blazers",
+    "team_1": "Dallas Mavericks",
+    "team_2": "Portland Trail Blazers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3411/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3414/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T01:00:00Z",
+    "endTime": "2026-12-11T04:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "00a25f353d85d28df467",
+    "title": "Milwaukee Bucks Vs Toronto Raptors",
+    "team_1": "Milwaukee Bucks",
+    "team_2": "Toronto Raptors",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3410/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3433/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T01:00:00Z",
+    "endTime": "2026-12-11T04:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "934a64150cd2b1bf2eab",
+    "title": "New England Patriots Vs Minnesota Vikings",
+    "team_1": "New England Patriots",
+    "team_2": "Minnesota Vikings",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/4424/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/4423/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/9464/image/dark",
+    "src": "",
+    "event_name": "American football",
+    "venue": "",
+    "startTime": "2026-12-11T01:15:00Z",
+    "endTime": "2026-12-11T04:15:00Z",
+    "servers": [
+      {
+        "server_name": "TSN1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1/69a2a7041395406b970598f61680e7cf/cenc.mpd",
+        "drm_key": "14eeabf30c14b7fbf3008c03099ce011:17d2ac8dbc5429bd70af3433aa12158d",
+        "regionTag": ""
+      },
+      {
+        "server_name": "TSN4 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd",
+        "drm_key": "abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7",
+        "regionTag": ""
+      },
+      {
+        "server_name": "TSN5 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
+        "drm_key": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "cf3753a59692a83cf869",
+    "title": "Cruz Azul Vs CD Guadalajara",
+    "team_1": "Cruz Azul",
+    "team_2": "CD Guadalajara",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/1947/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/1938/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T02:00:00Z",
+    "endTime": "2026-12-11T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "TUDN MEXICO FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/o2vy4aahsh/out/v1/e293c932745a44dcaf897573dfc53532/cenc.mpd",
+        "drm_key": "763ce1ebcaf23502c8cf357c6ef423e1:0c5e6c0820a1ea28753721db00272411",
+        "regionTag": ""
+      },
+      {
+        "server_name": "CANAL5 MX+ FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ntkdl68eob/out/v1/bd5dfb7676994383881bc6e71877d29d/cenc.mpd",
+        "drm_key": "d695093ea3e66d75a4d213a3e2cbf360:01be3f645e89a067d2786c295f68dde4",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0cdbdce5c97786ce059b",
+    "title": "Sporting FC Vs CS Cartaginés",
+    "team_1": "Sporting FC",
+    "team_2": "CS Cartaginés",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/262906/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/7044/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11535/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T02:00:00Z",
+    "endTime": "2026-12-11T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "FOX DEPORTES FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "fb0de774ba61fe970595",
+    "title": "Phoenix Suns Vs Oklahoma City Thunder",
+    "team_1": "Phoenix Suns",
+    "team_2": "Oklahoma City Thunder",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3416/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3418/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T02:00:00Z",
+    "endTime": "2026-12-11T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "e7e11c29c867be4f2ced",
+    "title": "Utah Mammoth Vs St. Louis Blues",
+    "team_1": "Utah Mammoth",
+    "team_2": "St. Louis Blues",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/530472/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3695/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T02:00:00Z",
+    "endTime": "2026-12-11T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "PREMIER1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+        "regionTag": ""
+      },
+      {
+        "server_name": "NOVA2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+        "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "1fc47738596e3bbbaa75",
+    "title": "Vancouver Canucks Vs Nashville Predators",
+    "team_1": "Vancouver Canucks",
+    "team_2": "Nashville Predators",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3692/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3705/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T02:00:00Z",
+    "endTime": "2026-12-11T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "42ef4c54d62bca8898f3",
+    "title": "Seattle Kraken Vs Washington Capitals",
+    "team_1": "Seattle Kraken",
+    "team_2": "Washington Capitals",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/381707/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3691/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/234/image/dark",
+    "src": "",
+    "event_name": "Hockey",
+    "venue": "",
+    "startTime": "2026-12-11T02:30:00Z",
+    "endTime": "2026-12-11T05:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "73f9a83fc8e7f810260e",
+    "title": "Sacramento Kings Vs Minnesota Timberwolves",
+    "team_1": "Sacramento Kings",
+    "team_2": "Minnesota Timberwolves",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3413/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3426/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T03:00:00Z",
+    "endTime": "2026-12-11T06:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "56f219c7dcce922a17df",
+    "title": "Los Angeles Lakers Vs Utah Jazz",
+    "team_1": "Los Angeles Lakers",
+    "team_2": "Utah Jazz",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3427/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3434/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T03:00:00Z",
+    "endTime": "2026-12-11T06:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "2b41b7ffc7a811715ccd",
+    "title": "Golden State Warriors Vs Denver Nuggets",
+    "team_1": "Golden State Warriors",
+    "team_2": "Denver Nuggets",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3428/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3417/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T03:00:00Z",
+    "endTime": "2026-12-11T06:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "7bc5caf7bccae14a5e6f",
+    "title": "Los Angeles Clippers Vs Houston Rockets",
+    "team_1": "Los Angeles Clippers",
+    "team_2": "Houston Rockets",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/3425/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/3412/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/132/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-11T03:30:00Z",
+    "endTime": "2026-12-11T06:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "c73f17654fd68f88f7d9",
+    "title": "Adelaide United Vs Sydney FC",
+    "team_1": "Adelaide United",
+    "team_2": "Sydney FC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/174076/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/174106/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T05:50:00Z",
+    "endTime": "2026-12-11T08:50:00Z",
+    "servers": [
+      {
+        "server_name": "TNT2UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
+        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "116ed0c9c7f8b2db3f97",
+    "title": "Western Sydney Wanderers Vs Newcastle Jets",
+    "team_1": "Western Sydney Wanderers",
+    "team_2": "Newcastle Jets",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/174108/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/174102/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1894/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T08:00:00Z",
+    "endTime": "2026-12-11T11:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "6ec0f80f0041b3a21871",
+    "title": "Adelaide United Vs Macarthur FC",
+    "team_1": "Adelaide United",
+    "team_2": "Macarthur FC",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2946/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/371682/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T08:40:00Z",
+    "endTime": "2026-12-11T11:40:00Z",
+    "servers": [
+      {
+        "server_name": "TNT3UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dev1hjwzh9/out/v1/a5f0ee7ad7b24906b14f43bebbbe4678/cenc.mpd",
+        "drm_key": "cc91508324ce9dcaf425a43d58f1d9d4:643e5474d9edd87c7d9091c8c97994ca",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "09de03ab20d4e8161668",
+    "title": "Perth Glory Vs Melbourne City",
+    "team_1": "Perth Glory",
+    "team_2": "Melbourne City",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/2945/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/42210/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/136/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T10:45:00Z",
+    "endTime": "2026-12-11T13:45:00Z",
+    "servers": [
+      {
+        "server_name": "TNT1UK SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
+        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0a60c368e2d5ee129148",
+    "title": "Al-Qadsiah Vs Al-Fateh",
+    "team_1": "Al-Qadsiah",
+    "team_2": "Al-Fateh",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/56027/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/56023/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/955/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-11T11:40:00Z",
+    "endTime": "2026-12-11T14:40:00Z",
+    "servers": [
+      {
+        "server_name": "FOX DEPORTES FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "b6c9ad293ad447909775",
+    "title": "Peru Vs Panama",
+    "team_1": "Peru",
+    "team_2": "Panama",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/323787/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/132954/image",
+    "event_logo": "http://api.sofascore.com/api/v1/unique-tournament/36627/image/dark",
     "src": "",
     "event_name": "Football",
     "venue": "",
@@ -972,9 +2655,64 @@
     "endTime": "2026-12-10T02:00:00Z",
     "servers": [
       {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "LOW QUALITY (USE VPN)",
         "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
+        "stream_url": "http://193.47.62.41/hls/LOLOLO.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "4feee87d817eee3ed14c",
+    "title": "Pittsburgh Panthers Vs West Virginia Mountaineers",
+    "team_1": "Pittsburgh Panthers",
+    "team_2": "West Virginia Mountaineers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34638/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/34642/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-09T23:10:00Z",
+    "endTime": "2026-12-10T02:10:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62216/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "489f5a60f2f2712d3566",
+    "title": "Rutgers Scarlet Knights Vs Michigan Wolverines",
+    "team_1": "Rutgers Scarlet Knights",
+    "team_2": "Michigan Wolverines",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/86666/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/34615/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-09T23:30:00Z",
+    "endTime": "2026-12-10T02:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62224/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      },
+      {
+        "server_name": "LOW QUALITY (USE VPN)",
+        "stream_type": "m3u8",
+        "stream_url": "http://193.47.62.41/hls/LOLOLOA.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1015,6 +2753,13 @@
         "stream_url": "https://chatgpt.hereisman.net/playlist/54227/load-playlist?&.m3u8",
         "drm_key": "",
         "regionTag": ""
+      },
+      {
+        "server_name": "LOW QUALITY (USE VPN)",
+        "stream_type": "m3u8",
+        "stream_url": "http://193.47.62.41/hls/JJJJ.m3u8",
+        "drm_key": "",
+        "regionTag": ""
       }
     ],
     "reminder_before": 5
@@ -1034,9 +2779,30 @@
     "endTime": "2026-12-10T03:00:00Z",
     "servers": [
       {
+        "server_name": "NOVA1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport1/playlist_cenc.mpd",
+        "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "regionTag": ""
+      },
+      {
+        "server_name": "PREMIERE2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd",
+        "drm_key": "1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19",
+        "regionTag": ""
+      },
+      {
+        "server_name": "TOP EVENT FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/gjsukewpxp/out/v1/ef14aacf858248839b9867eec5caf563/cenc.mpd",
+        "drm_key": "368bd4ebe301406897324bc777650411:69d27c2c2b7de927d67aacc973259901",
+        "regionTag": ""
+      },
+      {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62226/load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1044,15 +2810,15 @@
     "reminder_before": 5
   },
   {
-    "id": "7478557c764dfbae0556",
-    "title": "Boston Fleet Vs Ottawa Charge",
-    "team_1": "Boston Fleet",
-    "team_2": "Ottawa Charge",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/501486/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/501479/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/21727/image/dark",
+    "id": "9fc80cc083c0debb8edf",
+    "title": "Notre Dame Fighting Irish Vs Connecticut Huskies",
+    "team_1": "Notre Dame Fighting Irish",
+    "team_2": "Connecticut Huskies",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/94657/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/94659/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
     "src": "",
-    "event_name": "Hockey",
+    "event_name": "Basketball",
     "venue": "",
     "startTime": "2026-12-10T00:00:00Z",
     "endTime": "2026-12-10T03:00:00Z",
@@ -1060,7 +2826,103 @@
       {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62225/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "db2e65b529031a91b72a",
+    "title": "Massachusetts Minutemen Vs Western Michigan Broncos",
+    "team_1": "Massachusetts Minutemen",
+    "team_2": "Western Michigan Broncos",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/86806/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/86784/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T00:00:00Z",
+    "endTime": "2026-12-10T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62230/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "3ad8d5150017654550ab",
+    "title": "Central Michigan Chippewas Vs Kent State Golden Flashes",
+    "team_1": "Central Michigan Chippewas",
+    "team_2": "Kent State Golden Flashes",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/86694/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/87818/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T00:00:00Z",
+    "endTime": "2026-12-10T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62237/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "b0aeee200f731fb0a397",
+    "title": "SIU Edwardsville Cougars Vs North Dakota Fighting Sioux",
+    "team_1": "SIU Edwardsville Cougars",
+    "team_2": "North Dakota Fighting Sioux",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/87184/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/86714/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T00:00:00Z",
+    "endTime": "2026-12-10T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62231/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "aed6d2302a37d6e7383c",
+    "title": "Siena Saints Vs St. Bonaventure Bonnies",
+    "team_1": "Siena Saints",
+    "team_2": "St. Bonaventure Bonnies",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34651/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/66350/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T00:00:00Z",
+    "endTime": "2026-12-10T03:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62228/load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1084,7 +2946,7 @@
       {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62243/load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1092,23 +2954,23 @@
     "reminder_before": 5
   },
   {
-    "id": "d2dbf6945fcb3e24e227",
-    "title": "Regatas Corrientes Vs Atenas de Córdoba",
-    "team_1": "Regatas Corrientes",
-    "team_2": "Atenas de Córdoba",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/125894/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/125872/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/1680/image/dark",
+    "id": "79fca853e865caedffdc",
+    "title": "Atlético Nacional Vs Once Caldas",
+    "team_1": "Atlético Nacional",
+    "team_2": "Once Caldas",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/6106/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/6118/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
     "src": "",
-    "event_name": "Basketball",
+    "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-10T01:05:00Z",
-    "endTime": "2026-12-10T04:05:00Z",
+    "startTime": "2026-12-10T00:30:00Z",
+    "endTime": "2026-12-10T03:30:00Z",
     "servers": [
       {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "stream_url": "http://193.47.62.41/hls/LOLOLOAAA.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1116,58 +2978,284 @@
     "reminder_before": 5
   },
   {
-    "id": "f6deb7fc46bd639e3a48",
-    "title": "Australia Vs New Zealand",
-    "team_1": "Australia",
-    "team_2": "New Zealand",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/187746/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/187755/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33676/image/dark",
+    "id": "f282fd7381b661318d73",
+    "title": "Independiente Santa Fe Vs Independiente Medellín",
+    "team_1": "Independiente Santa Fe",
+    "team_2": "Independiente Medellín",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/6116/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/6115/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/11539/image/dark",
     "src": "",
-    "event_name": "Cricket",
+    "event_name": "Football",
     "venue": "",
-    "startTime": "2026-12-10T02:15:00Z",
-    "endTime": "2026-12-10T05:15:00Z",
+    "startTime": "2026-12-10T00:30:00Z",
+    "endTime": "2026-12-10T03:30:00Z",
     "servers": [
       {
-        "server_name": "WILLOW FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd",
-        "drm_key": "ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b",
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "http://193.47.62.41/hls/AFFFF.m3u8",
+        "drm_key": "",
         "regionTag": ""
-      },
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "cd8037a4e00cb5848941",
+    "title": "Minnesota Golden Gophers Vs Northern Iowa Panthers",
+    "team_1": "Minnesota Golden Gophers",
+    "team_2": "Northern Iowa Panthers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/271249/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/249419/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T01:00:00Z",
+    "endTime": "2026-12-10T04:00:00Z",
+    "servers": [
       {
-        "server_name": "TNT1UK SPORTS FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/rhf2dwosdt/out/v1/ee550d2a68d846c797e6ce4de2e8b76d/cenc.mpd",
-        "drm_key": "69a5aa835a061ce64a630d1046727e40:d02feac8a999bd06bf4059bf33411749",
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62253/load-playlist-multi?&.m3u8",
+        "drm_key": "",
         "regionTag": ""
-      },
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "1f7ca9e5f1930029df7a",
+    "title": "Iowa Hawkeyes Vs Iowa State Cyclones",
+    "team_1": "Iowa Hawkeyes",
+    "team_2": "Iowa State Cyclones",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/271077/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/249072/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T01:00:00Z",
+    "endTime": "2026-12-10T04:00:00Z",
+    "servers": [
       {
-        "server_name": "FANCODE FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
-        "drm_key": "0e47c9f3fc42508890477a3c08bdbefa:f2886951de89b084ef21e4281ec20ab6",
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62252/load-playlist-multi?&.m3u8",
+        "drm_key": "",
         "regionTag": ""
-      },
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "1264d4e500427f31a51b",
+    "title": "Maryland Terrapins Vs Michigan State Spartans",
+    "team_1": "Maryland Terrapins",
+    "team_2": "Michigan State Spartans",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34611/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/34656/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T01:30:00Z",
+    "endTime": "2026-12-10T04:30:00Z",
+    "servers": [
       {
-        "server_name": "WILLOW 2",
-        "stream_type": "mpd",
-        "stream_url": "https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/n4raipkqu1/out/v1/66e56d9ba37f438e9dc84b047cc83bf3/cenc.mpd",
-        "drm_key": "ceb3436f42b299e568634cce7a4991d3:6f4fd971a40c8d1daa41ad8db899368b",
-        "regionTag": ""
-      },
-      {
-        "server_name": "EUROSPORT FHD",
-        "stream_type": "mpd",
-        "stream_url": "https://wbd.skandha.tv/EuroSport_HD/EuroSport_HD.isml/.mpd",
-        "drm_key": "12ed56d780abcfebcd23aa27e4ac5015:6784567890abcfebcd23aa27e4ac2814",
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62255/load-playlist-multi?&.m3u8",
+        "drm_key": "",
         "regionTag": ""
       },
       {
         "server_name": "LOW QUALITY (USE VPN)",
         "stream_type": "m3u8",
-        "stream_url": "http://193.47.62.41/hls/A333Q.m3u8",
+        "stream_url": "http://193.47.62.41/hls/LOLOLOA.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "62ae15226527af055883",
+    "title": "Boston College Eagles Vs Northeastern Huskies",
+    "team_1": "Boston College Eagles",
+    "team_2": "Northeastern Huskies",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34646/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/87182/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62260/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "9c42803328aed3ad95f5",
+    "title": "Kentucky Wildcats Vs Louisville Cardinals",
+    "team_1": "Kentucky Wildcats",
+    "team_2": "Louisville Cardinals",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/216413/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/216384/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62259/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "5cda6e80822082c2efce",
+    "title": "Chivas Vs Monterrey",
+    "team_1": "Chivas",
+    "team_2": "Monterrey",
+    "team_1_logo": "https://static.flashscore.com/res/image/data/ro844CyS-lEs0thDm.png",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/274540/image",
+    "event_logo": "http://api.sofascore.com/api/v1/unique-tournament/11621/image/dark",
+    "src": "",
+    "event_name": "Football",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "FOX DEPORTES FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+        "drm_key": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FOX MX ONE+ FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd",
+        "drm_key": "8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297",
+        "regionTag": ""
+      },
+      {
+        "server_name": "FOX1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+        "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "f18109df8551e0568de7",
+    "title": "California Baptist Lancers Vs Pepperdine Waves",
+    "team_1": "California Baptist Lancers",
+    "team_2": "Pepperdine Waves",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/371228/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/271038/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62258/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "9df67b9321cfc4ff3015",
+    "title": "Utah Utes Vs California Baptist Lancers",
+    "team_1": "Utah Utes",
+    "team_2": "California Baptist Lancers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34644/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/303671/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62258/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "78a80d5c7aef36411301",
+    "title": "Gonzaga Bulldogs Vs Incarnate Word Cardinals",
+    "team_1": "Gonzaga Bulldogs",
+    "team_2": "Incarnate Word Cardinals",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/34620/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/236896/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62256/load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "6e903f15ac822349e332",
+    "title": "Long Beach State 49ers Vs Idaho Vandals",
+    "team_1": "Long Beach State 49ers",
+    "team_2": "Idaho Vandals",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/249068/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/216393/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33655/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:00:00Z",
+    "endTime": "2026-12-10T05:00:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62261/load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1189,9 +3277,54 @@
     "endTime": "2026-12-10T05:30:00Z",
     "servers": [
       {
+        "server_name": "PREMIER1 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/m6sqanvm2m/out/v1/f6beb46c6e9a4132ad739f3ca27df6aa/cenc.mpd",
+        "drm_key": "1444f4235529f183f0a5a486befe9cdb:e5e3fec67a1bb3472a2089c8a0a2557f",
+        "regionTag": ""
+      },
+      {
+        "server_name": "NOVA2 SPORTS FHD",
+        "stream_type": "mpd",
+        "stream_url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+        "drm_key": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d",
+        "regionTag": ""
+      },
+      {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
         "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      },
+      {
+        "server_name": "SPORTSCAST",
+        "stream_type": "m3u8",
+        "stream_url": "https://live.kinescopecdn.net/on-air/5bf2c07e-3604-42cf-959a-67ed8914ffd5/094163a6-e8e4-4e59-b366-744e188696c5/master.m3u8",
+        "drm_key": "",
+        "regionTag": ""
+      }
+    ],
+    "reminder_before": 5
+  },
+  {
+    "id": "0ee50af56e6df6cb6f84",
+    "title": "Pepperdine Waves Vs Prairie View A&M Panthers",
+    "team_1": "Pepperdine Waves",
+    "team_2": "Prairie View A&M Panthers",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/86692/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/88334/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
+    "src": "",
+    "event_name": "Basketball",
+    "venue": "",
+    "startTime": "2026-12-10T02:30:00Z",
+    "endTime": "2026-12-10T05:30:00Z",
+    "servers": [
+      {
+        "server_name": "SERVER TV+ HD",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62263/load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1213,64 +3346,23 @@
     "endTime": "2026-12-10T06:00:00Z",
     "servers": [
       {
-        "server_name": "SERVER TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://chatgpt.hereisman.net/playlist//load-playlist-multi?&.m3u8",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "763c7c769e0ea89719f9",
-    "title": "Spain U17 Vs Senegal U17",
-    "team_1": "Spain U17",
-    "team_2": "Senegal U17",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/22479/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/323076/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/279/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-10T13:00:00Z",
-    "endTime": "2026-12-10T16:00:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
-        "stream_type": "m3u8",
-        "stream_url": "https://pub-ca49e522c3c5499996e6b20e5dce3edb.r2.dev/sktech/hls/sktech_sk.mp4",
-        "drm_key": "",
-        "regionTag": ""
-      }
-    ],
-    "reminder_before": 5
-  },
-  {
-    "id": "c9e55a659c833fb1cdd1",
-    "title": "Arsenal U19 Vs Real Madrid U19",
-    "team_1": "Arsenal U19",
-    "team_2": "Real Madrid U19",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/90120/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/120854/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
-    "src": "",
-    "event_name": "Football",
-    "venue": "",
-    "startTime": "2026-12-09T13:00:00Z",
-    "endTime": "2026-12-09T16:00:00Z",
-    "servers": [
-      {
-        "server_name": "STREAM TV+ HD",
+        "server_name": "FOX1 SPORTS FHD",
         "stream_type": "mpd",
-        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/puehlftk5j/out/v1/f7f0da1ee112481ca0024e6d4dd97f4a/cenc.mpd",
-        "drm_key": "f3df7843080ae743bf865dc5fdf64c68:567c863bc12eb74788ea74888c042e1b",
+        "stream_url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd",
+        "drm_key": "5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16",
+        "regionTag": ""
+      },
+      {
+        "server_name": "HD QUALITY",
+        "stream_type": "m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62265/load-playlist?&.m3u8",
+        "drm_key": "",
         "regionTag": ""
       },
       {
         "server_name": "LOW QUALITY (USE VPN)",
         "stream_type": "m3u8",
-        "stream_url": "http://193.47.62.41/hls/KTTTAAq.m3u8",
+        "stream_url": "http://193.47.62.41/hls/LOLOLOAA.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
@@ -1278,23 +3370,23 @@
     "reminder_before": 5
   },
   {
-    "id": "6c3e1567d240db7e3ad9",
-    "title": "Borussia Dortmund U19 Vs Inter U20",
-    "team_1": "Borussia Dortmund U19",
-    "team_2": "Inter U20",
-    "team_1_logo": "https://img.sofascore.com/api/v1/team/43719/image",
-    "team_2_logo": "https://img.sofascore.com/api/v1/team/826804/image",
-    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/2132/image/dark",
+    "id": "f9f50fe8f513268cc2e4",
+    "title": "St Mary's Gaels Vs New Mexico State Aggies",
+    "team_1": "St Mary's Gaels",
+    "team_2": "New Mexico State Aggies",
+    "team_1_logo": "https://img.sofascore.com/api/v1/team/41207/image",
+    "team_2_logo": "https://img.sofascore.com/api/v1/team/41220/image",
+    "event_logo": "http://img.sofascore.com/api/v1/unique-tournament/33651/image/dark",
     "src": "",
-    "event_name": "Football",
+    "event_name": "Basketball",
     "venue": "",
-    "startTime": "2026-12-09T13:00:00Z",
-    "endTime": "2026-12-09T16:00:00Z",
+    "startTime": "2026-12-10T03:00:00Z",
+    "endTime": "2026-12-10T06:00:00Z",
     "servers": [
       {
         "server_name": "SERVER TV+ HD",
         "stream_type": "m3u8",
-        "stream_url": "https://live3979.zundrixmediapipeline.com/live/channel13.m3u8",
+        "stream_url": "https://chatgpt.hereisman.net/playlist/62264/load-playlist-multi?&.m3u8",
         "drm_key": "",
         "regionTag": ""
       }
